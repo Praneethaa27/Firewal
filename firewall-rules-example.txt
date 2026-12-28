@@ -1,0 +1,10 @@
+ILLUSTRATIVE EXPECTED CONFIGURATION — NOT ACTUAL SYSTEM OUTPUT
+DisplayName: Task4-Block-Telnet
+Enabled: True
+Direction: Inbound
+Action: Block
+Profile: Any
+Protocol: TCP
+LocalPort: 23
+Connectivity result: Pending actual test
+Cleanup: Pending actual execution
